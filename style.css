@@ -1,0 +1,145 @@
+/* GLOBAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #FFF7F8;
+    color: #2A2A2A;
+    padding: 40px 20px;
+}
+
+/* MAIN TITLE */
+h1 {
+    text-align: center;
+    color: #7A0C21;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #7A0C21;
+    margin-bottom: 40px;
+}
+
+/* TOPIC CARDS */
+.topic {
+    background: #FAF3F4;
+    border-left: 8px solid #7A0C21;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 18px;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.topic:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+}
+
+.topic h2 {
+    color: #7A0C21;
+    margin-bottom: 15px;
+}
+
+/* EXAMPLES */
+.example-box {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e7d5d8;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.deriv {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* FRACTION FORMAT (dx/dx) */
+.frac {
+    display: inline-block;
+    text-align: center;
+}
+
+.frac .top {
+    border-bottom: 2px solid #000;
+    display: block;
+    padding: 2px 4px;
+}
+
+.frac .bottom {
+    display: block;
+    padding: 2px 4px;
+}
+
+/* STEPS */
+.steps {
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.steps p {
+    margin-bottom: 6px;
+}
+
+/* VIDEO TUTORIALS SECTION */
+.video-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.video-section h2 {
+    color: #7A0C21;
+    text-align: center;
+}
+
+.video-list {
+    margin-top: 20px;
+    display: grid;
+    gap: 20px;
+}
+
+/* YOUTUBE CARDS */
+.video-card {
+    background: white;
+    padding: 15px;
+    border-radius: 14px;
+    border: 1px solid #e7d5d8;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+.video-card:hover {
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+}
+
+.video-card a {
+    color: #7A0C21;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.video-card a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #7A0C21;
+    font-weight: 600;
+}
